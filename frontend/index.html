@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- installed from Safari "Add to Home Screen": opens full screen, no address bar -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="SectorZero">
+  <meta name="theme-color" content="#1f4f7a">
+  <link rel="apple-touch-icon" href="/static/icons/apple-touch-icon.png">
+  <link rel="manifest" href="/static/manifest.json">
+  <title>SectorZero</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Crect width=%2716%27 height=%2716%27 fill=%27%231f4f7a%27/%3E%3Crect x=%273%27 y=%273%27 width=%274%27 height=%274%27 fill=%27%23fff%27/%3E%3Crect x=%279%27 y=%279%27 width=%274%27 height=%274%27 fill=%27%23e07a70%27/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">SectorZero</span>
+      <span class="brand-sub">Deleted-File &amp; Metadata Recovery Trainer</span>
+    </div>
+    <div class="case-chip" id="caseChip"></div>
+    <div class="top-actions">
+      <span class="timer" id="timer" title="Time on this case"></span>
+      <button class="btn" id="mentorBtn" hidden>Ask AI mentor</button>
+      <button class="btn ghost" id="hintBtn" hidden>Hint</button>
+      <button class="btn" id="submitBtn" hidden>Submit for grading</button>
+      <button class="btn primary" id="demoBtn">&#9654; Watch demo</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <nav class="sidebar" id="nav">
+      <button data-view="home" class="active"><span class="num">00</span><span class="full">Home</span><span class="short">Home</span></button>
+      <div class="nav-label">Investigation</div>
+      <button data-view="brief"><span class="num">01</span><span class="full">Case briefing</span><span class="short">Brief</span></button>
+      <button data-view="files"><span class="num">02</span><span class="full">Files</span><span class="short">Files</span> <span class="badge" id="bFiles"></span></button>
+      <button data-view="disk"><span class="num">03</span><span class="full">Disk blocks</span><span class="short">Disk</span></button>
+      <button data-view="locker"><span class="num">04</span><span class="full">Evidence locker</span><span class="short">Locker</span> <span class="badge" id="bLocker"></span></button>
+      <button data-view="timeline"><span class="num">05</span><span class="full">Timeline</span><span class="short">Timeline</span> <span class="badge" id="bTimeline"></span></button>
+      <button data-view="report"><span class="num">06</span><span class="full">Score report</span><span class="short">Score</span></button>
+      <div class="side-foot">Training sandbox. Every case is invented; no real files are read.</div>
+    </nav>
+    <main id="main"></main>
+  </div>
+
+  <aside class="guide" id="guide" hidden></aside>
+  <aside class="mentor" id="mentor" hidden></aside>
+  <div class="caption" id="caption" hidden></div>
+
+  <div class="modal-bg" id="modalBg" hidden>
+    <div class="modal" id="modal"></div>
+  </div>
+  <div class="toasts" id="toasts"></div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+.venv
+data
+tests
+app
+*.bat
+requirements-dev.txt
+mentor_key.txt
+__pycache__

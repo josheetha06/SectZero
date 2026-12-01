@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+data/
+mentor_key.txt
+.vercel
+
+.vercel
+
+# Separate repo, already on GitHub as SECTOR-ZERO
+SECTOR ZERO/

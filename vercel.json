@@ -1,0 +1,7 @@
+{
+  "framework": null,
+  "rewrites": [{ "source": "/(.*)", "destination": "/api/index" }],
+  "functions": {
+    "api/index.py": { "includeFiles": "{backend,frontend}/**", "maxDuration": 60 }
+  }
+}
